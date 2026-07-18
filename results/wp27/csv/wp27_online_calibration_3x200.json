@@ -53,6 +53,7 @@
     }
   },
   "observed_safe_configurations": 230,
+  "observed_safe_with_common_coverage": 0,
   "wilson95_safe_configurations": 0,
   "best_unrestricted": {
     "gamma_threshold": 0.0,
